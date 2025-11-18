@@ -1,0 +1,14 @@
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.AssemblyInfoInputs.cache
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.AssemblyInfo.cs
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.csproj.CoreCompileInputs.cache
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\bin\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.exe
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\bin\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.deps.json
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\bin\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.runtimeconfig.json
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\bin\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.dll
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\bin\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.pdb
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.dll
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\refint\PracticaGitJoseAlejandroGonzalez.dll
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.pdb
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\PracticaGitJoseAlejandroGonzalez.genruntimeconfig.cache
+C:\Users\josea\source\repos\PracticaGitJoseAlejandroGonzalez\obj\Debug\net8.0\ref\PracticaGitJoseAlejandroGonzalez.dll
